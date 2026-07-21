@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Cleaning Quote | Apexridge Cleaning Colorado</title>
+<meta name="description" content="Request a free custom cleaning quote from Apexridge Cleaning for recurring home cleaning, deep cleaning, move-in and move-out cleaning, and rental turnover cleaning across Colorado's Front Range.">
+<link rel="canonical" href="https://www.apexridgecleaning.com/booking.html">
+<meta property="og:title" content="Request a Free Cleaning Quote | Apexridge Cleaning">
+<meta property="og:description" content="Tell us about your space, cleaning priorities, schedule, and service needs to request a free custom cleaning quote from Apexridge Cleaning.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.apexridgecleaning.com/booking.html">
+<meta property="og:image" content="https://www.apexridgecleaning.com/apexridge-cleaning-quote-coordinator-answering-phone.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===========================================================
+   Apexridge Cleaning — booking page stylesheet
+   =========================================================== */
+
+.skip-to-main { position:absolute; left:-9999px; top:0; z-index:99999; background:var(--charcoal); color:#fff; padding:8px 16px; font-size:0.9rem; text-decoration:none; }
+.skip-to-main:focus { left:0; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:           #F8F7F4;
+  --bg-subtle:    #F1F4F2;
+  --bg-clean:     #EAF6F7;
+  --charcoal:     #232323;
+  --charcoal-lt:  #4a4a4a;
+  --charcoal-60:  rgba(35,35,35,0.72);
+  --mint:         #BFDCD6;
+  --mint-mid:     #7FAFA7;
+  --mint-dk:      #3F6F68;
+  --blue-soft:    #A8CFE8;
+  --white:        #ffffff;
+  --border:       #E2DED8;
+  --shadow-sm:    0 1px 4px rgba(35,35,35,0.06);
+  --shadow-md:    0 4px 20px rgba(35,35,35,0.08);
+  --shadow-lg:    0 12px 48px rgba(35,35,35,0.10), 0 3px 12px rgba(35,35,35,0.06);
+  --r:            18px;
+  --r-sm:         11px;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+html, body { overflow-x: hidden; max-width: 100%; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--charcoal);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 76px;
+}
+@media(min-width: 900px) { body { padding-bottom: 0; } }
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 200;
+  background: rgba(248,247,244,0.96);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px; height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  font-family: var(--font-display); font-size: 1.1rem; font-weight: 600;
+  color: var(--charcoal); text-decoration: none; letter-spacing: -0.01em;
+  display: flex; flex-direction: column; line-height: 1.15;
+}
+.nav-logo span {
+  font-family: var(--font-body); font-weight: 400; font-size: 0.62rem;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--charcoal-lt);
+}
+.nav-links { display: none; align-items: center; gap: 24px; list-style: none; }
+@media(min-width: 900px) { .nav-links { display: flex; } }
+.nav-links a { font-size: 0.84rem; font-weight: 500; color: var(--charcoal-lt); text-decoration: none; transition: color 0.18s; }
+.nav-links a:hover { color: var(--charcoal); }
+.nav-right { display: flex; align-items: center; gap: 14px; }
+.nav-phone { font-size: 0.83rem; color: var(--charcoal-lt); text-decoration: none; font-weight: 500; display: none; }
+@media(min-width: 600px) { .nav-phone { display: block; } }
+.nav-cta {
+  background: var(--charcoal); color: var(--white);
+  padding: 9px 18px; border-radius: 50px;
+  font-size: 0.82rem; font-weight: 600; text-decoration: none;
+  white-space: nowrap; transition: background 0.2s, transform 0.15s;
+}
+.nav-cta:hover { background: #333; transform: translateY(-1px); }
+
+/* ── MOBILE NAV ── */
+.mobile-menu-btn { display: flex; flex-direction: column; justify-content: center; gap: 5px; padding: 8px; cursor: pointer; background: none; border: none; margin-left: 8px; }
+@media(min-width: 900px) { .mobile-menu-btn { display: none; } }
+.mobile-menu-btn span { display: block; width: 22px; height: 2px; background: var(--charcoal); border-radius: 2px; transition: transform 0.25s, opacity 0.25s; }
+.mobile-menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.mobile-menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.mobile-menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.mobile-nav { display: none; }
+.mobile-nav.open {
+  display: block; position: fixed; top: 64px; left: 0; right: 0; width: 100%;
+  background: #F8F7F4; z-index: 9999; border-bottom: 2px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+@media(min-width: 900px) { .mobile-nav { display: none !important; } }
+.mobile-nav a {
+  display: block; width: 100%; font-family: inherit; font-size: 1rem; font-weight: 500;
+  color: var(--charcoal); text-decoration: none; padding: 16px 24px; border-bottom: 1px solid var(--border);
+  background: #F8F7F4; box-sizing: border-box;
+}
+.mobile-nav a:last-child { border-bottom: none; }
+.mobile-nav a:active { background: #ebe8e2; }
+
+/* ── BUTTONS ── */
+.btn-primary {
+  background: var(--charcoal); color: var(--white); padding: 14px 26px;
+  border-radius: 50px; font-size: 0.9rem; font-weight: 600;
+  text-decoration: none; display: inline-block; border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+.btn-primary:hover { background: #333; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(35,35,35,0.18); }
+.btn-secondary {
+  background: var(--white); color: var(--charcoal); padding: 14px 26px;
+  border-radius: 50px; font-size: 0.9rem; font-weight: 500;
+  text-decoration: none; display: inline-block;
+  border: 1.5px solid var(--border);
+  transition: border-color 0.2s, transform 0.15s;
+}
+.btn-secondary:hover { border-color: var(--charcoal); transform: translateY(-1px); }
+.btn-text {
+  font-size: 0.85rem; font-weight: 600; color: var(--mint-dk);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  transition: gap 0.18s;
+}
+.btn-text:hover { gap: 8px; }
+.btn-text::after { content: '→'; }
+
+/* ── SECTION UTILITIES ── */
+.section { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
+@media(min-width: 640px) { .section { padding: 88px 40px; } }
+.booking-hero { max-width: 1120px; margin: 0 auto; padding: 36px 24px 40px; text-align: center; }
+@media(min-width: 640px) { .booking-hero { padding: 46px 40px 48px; } }
+.booking-hero .hero-h1, .booking-hero .hero-sub { margin-left: auto; margin-right: auto; }
+.booking-hero .hero-cta-group { justify-content: center; }
+.section-eyebrow {
+  font-size: 0.71rem; font-weight: 700; letter-spacing: 0.13em;
+  text-transform: uppercase; color: var(--mint-dk); margin-bottom: 10px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 3vw, 2.15rem); font-weight: 400;
+  line-height: 1.2; letter-spacing: -0.022em; color: var(--charcoal);
+  margin-bottom: 12px;
+}
+.section-title em { font-style: italic; color: var(--mint-dk); }
+.section-intro { font-size: 0.98rem; color: var(--charcoal-lt); max-width: 580px; line-height: 1.68; margin-bottom: 40px; }
+.cta-group { display: flex; flex-wrap: wrap; gap: 11px; }
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.45s ease, transform 0.45s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+@media(prefers-reduced-motion: reduce) { .reveal, .service-card, .plan-card, .factor-card { transition: none; opacity: 1; transform: none; } }
+
+/* ── HERO ── */
+.hero-outer { max-width: 1200px; margin: 0 auto; padding: 40px 24px 48px; }
+@media(min-width: 900px) {
+  .hero-outer { display: grid; grid-template-columns: 6fr 5fr; gap: 48px; align-items: center; padding: 64px 40px 72px; }
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--bg-clean); border: 1px solid var(--mint);
+  color: var(--mint-dk); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.09em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 50px; margin-bottom: 16px;
+}
+.hero-eyebrow::before { content: ''; width: 6px; height: 6px; background: var(--mint-dk); border-radius: 50%; }
+.hero-h1 {
+  font-family: var(--font-display); font-size: clamp(1.9rem, 4vw, 2.8rem);
+  font-weight: 400; line-height: 1.13; letter-spacing: -0.03em; color: var(--charcoal); margin-bottom: 14px;
+}
+.hero-h1 em { font-style: italic; color: var(--mint-dk); }
+.hero-sub { font-size: 1.01rem; color: var(--charcoal-lt); line-height: 1.7; margin-bottom: 20px; max-width: 520px; }
+.hero-cta-group { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.hero-trust { font-size: 0.76rem; color: var(--charcoal-lt); font-weight: 500; line-height: 1.8; }
+.hero-trust span { color: var(--border); margin: 0 6px; }
+
+.hero-visual { margin-top: 8px; display: flex; align-items: flex-end; justify-content: center; }
+@media(min-width: 900px) { .hero-visual { margin-top: 0; } }
+@media(max-width: 899px) { .hero-visual { display: none; } }
+.hero-stage { position: relative; width: 100%; max-width: 380px; }
+.hero-stage::after {
+  content: ''; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%);
+  width: 58%; height: 14px; background: radial-gradient(ellipse, rgba(35,35,35,0.08) 0%, transparent 70%);
+  border-radius: 50%; pointer-events: none; z-index: 0;
+}
+.hero-stage img { display: block; width: 100%; height: auto; position: relative; z-index: 1; border-radius: 10px; box-shadow: var(--shadow-md); }
+
+/* ── TRUST STRIP ── */
+.trust-strip { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 0 24px; overflow-x: auto; }
+.trust-strip-inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: stretch; min-width: max-content; }
+@media(min-width: 800px) { .trust-strip-inner { min-width: 0; justify-content: center; } }
+.strip-item { display: flex; align-items: center; gap: 8px; padding: 16px 20px; white-space: nowrap; border-right: 1px solid var(--border); }
+.strip-item:last-child { border-right: none; }
+.strip-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint-mid); flex-shrink: 0; }
+.strip-item span { font-size: 0.79rem; font-weight: 600; color: var(--charcoal); }
+@media(min-width: 800px) { .strip-item[aria-hidden="true"] { display: none; } }
+@media(max-width: 799px) {
+  .trust-strip { overflow: hidden; padding: 0; }
+  .trust-strip-inner { display: flex; min-width: max-content; animation: marquee-scroll 16s linear infinite; will-change: transform; }
+  .trust-strip-inner:hover, .trust-strip-inner:focus-within { animation-play-state: paused; }
+  @keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+}
+@media(prefers-reduced-motion: reduce) and (max-width: 799px) { .trust-strip { overflow-x: auto; } .trust-strip-inner { animation: none; } }
+
+/* ── CLEANING PLAN SECTION ── */
+.plan-outer { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
+@media(min-width: 640px) { .plan-outer { padding: 88px 40px; } }
+.plan-cards { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 24px; max-width: 860px; }
+@media(min-width: 540px) { .plan-cards { grid-template-columns: 1fr 1fr; } }
+@media(min-width: 900px) { .plan-cards { grid-template-columns: repeat(4, 1fr); } }
+.plan-card-final { background: linear-gradient(135deg, var(--bg-clean) 0%, #dcefe9 100%); border-color: var(--mint); }
+.plan-card-final .plan-num { background: var(--mint-dk); color: white; border-color: transparent; }
+.plan-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 11px 12px 10px; display: flex; gap: 9px; align-items: flex-start;
+  opacity: 0; transform: translateY(10px); transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.plan-card.visible { opacity: 1; transform: translateY(0); }
+.plan-num {
+  flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--bg-clean); border: 1px solid var(--mint);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.62rem; font-weight: 700; color: var(--mint-dk); margin-top: 1px;
+}
+.plan-card h3 { font-size: 0.82rem; font-weight: 600; color: var(--charcoal); margin-bottom: 2px; line-height: 1.3; }
+.plan-card p { font-size: 0.74rem; color: var(--charcoal-lt); line-height: 1.42; margin: 0; }
+
+/* ── FORM ── */
+.quote-form-wrap { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 26px 24px; box-shadow: var(--shadow-md); }
+.quote-form-wrap--wide { max-width: 860px; margin: 0 auto; padding: 34px 30px; }
+@media(min-width: 640px) { .quote-form-wrap--wide { padding: 44px 48px; } }
+.quote-form-wrap h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 400; margin-bottom: 4px; }
+.quote-form-wrap--wide h3 { font-size: 1.4rem; }
+.quote-form-wrap .form-sub { font-size: 0.82rem; color: var(--charcoal-lt); margin-bottom: 20px; }
+.form-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media(min-width: 520px) { .form-grid.two-col { grid-template-columns: 1fr 1fr; } }
+.form-field { display: flex; flex-direction: column; gap: 6px; }
+.form-field label { font-size: 0.78rem; font-weight: 600; color: var(--charcoal); }
+.form-field input, .form-field select, .form-field textarea {
+  font-family: var(--font-body); font-size: 0.88rem; padding: 11px 13px;
+  border: 1.5px solid var(--border); border-radius: 9px; background: var(--bg);
+  color: var(--charcoal); transition: border-color 0.18s; width: 100%;
+}
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { outline: none; border-color: var(--mint-mid); }
+.form-field textarea { resize: vertical; min-height: 80px; }
+.form-radio-group, .form-checkbox-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.form-radio-group label, .form-checkbox-group label {
+  font-size: 0.78rem; font-weight: 500; color: var(--charcoal-lt);
+  border: 1.5px solid var(--border); border-radius: 50px; padding: 8px 14px;
+  cursor: pointer; transition: border-color 0.18s, background 0.18s;
+  display: inline-flex; align-items: center;
+}
+.form-radio-group input, .form-checkbox-group input { margin-right: 6px; }
+.form-microcopy { font-size: 0.76rem; color: var(--charcoal-60); margin-top: 12px; text-align: center; }
+.form-submit { width: 100%; margin-top: 6px; }
+
+/* ── SERVICE CARDS ── */
+.services-bg { background: var(--bg-subtle); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.services-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media(min-width: 580px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+@media(min-width: 900px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+.service-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 26px 22px 22px; display: flex; flex-direction: column; position: relative; overflow: hidden;
+  opacity: 0; transform: translateY(12px); transition: opacity 0.38s ease, transform 0.38s ease, box-shadow 0.2s;
+}
+.service-card.visible { opacity: 1; transform: translateY(0); }
+.service-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--mint) 0%, var(--blue-soft) 100%);
+  opacity: 0; transition: opacity 0.25s;
+}
+.service-card:hover { box-shadow: var(--shadow-md); }
+.service-card:hover::before { opacity: 1; }
+.service-card h3 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 400; color: var(--charcoal); margin-bottom: 10px; line-height: 1.25; }
+.service-card p { font-size: 0.83rem; color: var(--charcoal-lt); line-height: 1.62; flex: 1; margin-bottom: 18px; }
+.service-card .btn-text { align-self: flex-start; }
+
+/* ── PROOF ── */
+.proof-split { display: block; }
+@media(min-width: 960px) { .proof-split { display: grid; grid-template-columns: 5fr 4fr; gap: 44px; align-items: center; } }
+.proof-visual { margin-top: 40px; display: flex; justify-content: center; }
+@media(min-width: 960px) { .proof-visual { margin-top: 0; } }
+@media(max-width: 959px) { .proof-visual { display: none; } }
+.proof-stage { position: relative; width: 100%; max-width: 300px; }
+.proof-stage img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-md); }
+.proof-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin: 20px 0 24px; }
+.proof-list li { display: flex; gap: 10px; font-size: 0.92rem; color: var(--charcoal-lt); line-height: 1.5; align-items: flex-start; }
+.proof-list li::before {
+  content: '✓'; flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--mint); color: var(--mint-dk); font-size: 0.7rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; margin-top: 2px;
+}
+.review-quote {
+  background: var(--bg-clean); border: 1px solid var(--mint); border-radius: var(--r-sm);
+  padding: 22px 24px; font-family: var(--font-display); font-size: 1.02rem; font-style: italic;
+  color: var(--charcoal); line-height: 1.6; max-width: 640px;
+}
+
+/* ── CITY PILLS ── */
+.city-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.city-pill {
+  background: var(--white); border: 1px solid var(--border); border-radius: 50px;
+  padding: 9px 18px; font-size: 0.83rem; font-weight: 600; color: var(--charcoal);
+  text-decoration: none; transition: border-color 0.18s, background 0.18s;
+}
+.city-pill:hover { border-color: var(--mint-mid); background: var(--bg-clean); }
+
+/* ── FAQ ── */
+.faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
+.faq-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm); overflow: hidden; }
+.faq-item summary {
+  padding: 18px 20px; font-size: 0.94rem; font-weight: 600; color: var(--charcoal);
+  cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; font-size: 1.3rem; color: var(--mint-dk); flex-shrink: 0; transition: transform 0.2s; }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item p { padding: 0 20px 18px; font-size: 0.86rem; color: var(--charcoal-lt); line-height: 1.65; }
+
+/* ── FINAL QUOTE SECTION ── */
+/* ── FINAL CTA ── */
+.final-cta { background: linear-gradient(140deg, #f2efe9 0%, #e5f2ef 100%); padding: 88px 24px; text-align: center; border-top: 1px solid var(--border); }
+.final-cta .section-eyebrow { display: inline-block; margin-bottom: 14px; }
+.final-cta h2 {
+  font-family: var(--font-display); font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-weight: 400; margin-bottom: 14px; letter-spacing: -0.025em; color: var(--charcoal);
+}
+.final-cta h2 em { font-style: italic; color: var(--mint-dk); }
+.final-cta p { font-size: 1rem; color: var(--charcoal-lt); max-width: 480px; margin: 0 auto 30px; line-height: 1.65; }
+.final-cta .cta-group { justify-content: center; }
+.final-cta .cta-microcopy { margin-top: 34px; font-size: 0.8rem; color: var(--charcoal-60); }
+
+/* ── FOOTER ── */
+footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44px 24px; font-size: 0.81rem; line-height: 1.65; }
+.footer-inner { max-width: 1120px; margin: 0 auto; }
+.footer-top { display: flex; flex-direction: column; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 22px; }
+@media(min-width: 760px) { .footer-top { flex-direction: row; justify-content: space-between; } }
+.footer-logo { font-family: var(--font-display); font-size: 1.05rem; color: white; font-weight: 400; margin-bottom: 6px; }
+.footer-tagline { font-size: 0.8rem; color: rgba(255,255,255,0.4); max-width: 360px; }
+.footer-cols { display: flex; gap: 40px; flex-wrap: wrap; }
+.footer-col-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 10px; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+.footer-links a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.82rem; transition: color 0.18s; }
+.footer-links a:hover { color: white; }
+.footer-bottom { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: flex-start; }
+.footer-area { max-width: 480px; font-size: 0.78rem; color: rgba(255,255,255,0.35); line-height: 1.6; }
+
+/* ── STICKY MOBILE CTA ── */
+.sticky-cta {
+  position: fixed; bottom: 0; left: 0; right: 0; background: var(--charcoal); padding: 10px 16px;
+  z-index: 300; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  box-shadow: 0 -3px 18px rgba(35,35,35,0.14); transition: transform 0.3s ease;
+}
+@media(min-width: 900px) { .sticky-cta { display: none; } }
+.sticky-cta p { font-size: 0.75rem; color: rgba(255,255,255,0.65); line-height: 1.3; }
+.sticky-cta p strong { color: white; display: block; font-size: 0.82rem; }
+.sticky-cta a {
+  background: var(--mint); color: var(--charcoal); padding: 9px 16px; border-radius: 50px;
+  font-size: 0.81rem; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; transition: background 0.2s;
+}
+.sticky-cta a:hover { background: var(--mint-mid); color: white; }
+
+/* ── PROBLEM SECTION ── */
+.problem-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 8px; }
+@media(min-width: 640px) { .problem-grid { grid-template-columns: repeat(3, 1fr); } }
+.problem-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 24px 22px 20px; opacity: 0; transform: translateY(12px);
+  transition: opacity 0.38s ease, transform 0.38s ease, box-shadow 0.2s;
+}
+.problem-card.visible { opacity: 1; transform: translateY(0); }
+.problem-card:hover { box-shadow: var(--shadow-md); }
+.problem-card h3 { font-family: var(--font-display); font-size: 1.02rem; font-weight: 400; color: var(--charcoal); margin-bottom: 10px; line-height: 1.3; }
+.problem-card p { font-size: 0.85rem; color: var(--charcoal-lt); line-height: 1.6; }
+
+/* ── QUOTE FACTORS ── */
+/* V2: center the Quote Factors intro composition */
+#quote-factors .section-eyebrow,
+#quote-factors .section-title { text-align: center; }
+#quote-factors .section-intro { text-align: center; margin-left: auto; margin-right: auto; }
+#quote-factors .factor-card { text-align: left; }
+.factor-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 8px; }
+@media(min-width: 560px) { .factor-grid { grid-template-columns: 1fr 1fr; } }
+@media(min-width: 900px) { .factor-grid { grid-template-columns: repeat(4, 1fr); } }
+.factor-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 20px 18px 18px; opacity: 0; transform: translateY(12px);
+  transition: opacity 0.38s ease, transform 0.38s ease, box-shadow 0.2s;
+}
+.factor-card.visible { opacity: 1; transform: translateY(0); }
+.factor-card:hover { box-shadow: var(--shadow-md); }
+.factor-card h3 { font-family: var(--font-display); font-size: 0.96rem; font-weight: 400; color: var(--charcoal); margin-bottom: 8px; line-height: 1.3; }
+.factor-card p { font-size: 0.8rem; color: var(--charcoal-lt); line-height: 1.55; }
+
+/* ── PROCESS SECTION ── */
+.process-outer { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
+@media(min-width: 640px) { .process-outer { padding: 88px 40px; } }
+.process-steps { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 24px; max-width: 720px; }
+@media(min-width: 560px) { .process-steps { grid-template-columns: 1fr 1fr; } }
+/* V2: center the whole What Happens Next composition */
+#process-next { text-align: center; }
+#process-next .process-steps { margin-left: auto; margin-right: auto; }
+#process-next .process-step { text-align: left; }
+.process-step {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 18px 18px 16px; display: flex; gap: 12px; align-items: flex-start;
+  opacity: 0; transform: translateY(10px); transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.process-step.visible { opacity: 1; transform: translateY(0); }
+.process-num {
+  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--charcoal); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 0.9rem; font-weight: 400;
+}
+.process-step h3 { font-size: 0.88rem; font-weight: 600; color: var(--charcoal); margin-bottom: 4px; line-height: 1.3; }
+.process-step p { font-size: 0.78rem; color: var(--charcoal-lt); line-height: 1.5; margin: 0; }
+
+/* ── SCENARIOS SECTION ── */
+.scenario-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media(min-width: 640px) { .scenario-grid { grid-template-columns: 1fr 1fr; } }
+@media(min-width: 960px) { .scenario-grid { grid-template-columns: repeat(3, 1fr); } }
+.scenario-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-sm);
+  padding: 24px 22px 20px; opacity: 0; transform: translateY(12px);
+  transition: opacity 0.38s ease, transform 0.38s ease, box-shadow 0.2s;
+}
+.scenario-card.visible { opacity: 1; transform: translateY(0); }
+.scenario-card:hover { box-shadow: var(--shadow-md); }
+.scenario-card h3 { font-family: var(--font-display); font-size: 1.02rem; font-weight: 400; color: var(--charcoal); margin-bottom: 10px; line-height: 1.3; }
+.scenario-card p { font-size: 0.85rem; color: var(--charcoal-lt); line-height: 1.6; }
+@media(max-width: 520px) {
+  .hero-cta-group { flex-direction: column; }
+  .hero-cta-group .btn-primary, .hero-cta-group .btn-secondary { width: 100%; text-align: center; }
+}
+@media(max-width: 799px) {
+  .cta-group { flex-direction: column; align-items: stretch; }
+  .cta-group .btn-primary, .cta-group .btn-secondary { width: 100%; text-align: center; box-sizing: border-box; min-width: 0; }
+}
+
+</style>
+
+<!-- TODO: Replace with final business contact information (structured data telephone and email below) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HouseCleaningService",
+  "name": "Apexridge Cleaning",
+  "description": "Colorado home and property cleaning company. Recurring cleaning, deep cleaning, move-in cleaning, move-out cleaning, kitchen and bathroom cleaning, and rental turnover cleaning. Free Custom Cleaning Quote.",
+  "url": "https://www.apexridgecleaning.com/",
+  "telephone": "+17195550100",
+  "email": "hello@apexridgecleaning.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "CO",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Colorado Springs, CO",
+    "Monument, CO",
+    "Castle Rock, CO",
+    "Parker, CO",
+    "Franktown, CO",
+    "Highlands Ranch, CO",
+    "Littleton, CO",
+    "Denver, CO",
+    "Golden, CO",
+    "Fort Collins, CO"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Request a Cleaning Quote | Apexridge Cleaning Colorado",
+  "url": "https://www.apexridgecleaning.com/booking.html",
+  "description": "Request a free custom cleaning quote from Apexridge Cleaning for recurring home cleaning, deep cleaning, move-in and move-out cleaning, and rental turnover cleaning across Colorado's Front Range.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Apexridge Cleaning",
+    "url": "https://www.apexridgecleaning.com/"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I have to know exactly what kind of cleaning I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Choose the closest option and share a short note. We can help clarify the right service and next step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I request recurring cleaning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can request weekly, biweekly, monthly, or custom recurring cleaning depending on your home and schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I request move-in or move-out cleaning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We can help with move-in, move-out, and rental turnover cleaning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you clean homes with pets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Include pet information in the quote request so we can account for pet hair, access, and any special instructions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after I submit the form?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We review the details and follow up with the next step. If anything is unclear, we may ask a few questions before preparing the quote or recommendation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the quote free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Requesting a cleaning quote is free, and there is no pressure to move forward."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve Colorado's Front Range, including Colorado Springs, Monument, Castle Rock, Parker, Franktown, Highlands Ranch, Littleton, Denver, Golden, Fort Collins, and nearby communities."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+<!-- SECTION 1 — NAVIGATION -->
+<nav aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="Apexridge Cleaning — Home">
+    Apexridge
+    <span>Cleaning</span>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#cleaning-plan">Cleaning Plan</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="what-to-expect.html">What to Expect</a></li>
+    <li><a href="index.html#process">Process</a></li>
+    <li><a href="service-area.html">Service Area</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <!-- TODO: Replace with final business contact information -->
+    <a href="tel:+17195550100" class="nav-phone">(719) 555-0100</a>
+    <a href="#quote-form" class="nav-cta">Request Quote</a>
+    <button class="mobile-menu-btn" id="mob-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="index.html#cleaning-plan">Cleaning Plan</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="what-to-expect.html">What to Expect</a>
+  <a href="index.html#process">Process</a>
+  <a href="service-area.html">Service Area</a>
+  <a href="contact.html">Contact</a>
+  <a href="#faq">FAQ</a>
+  <a href="#quote-form">Request Quote</a>
+</nav>
+
+<main id="main-content">
+
+<!-- SECTION 2 — BOOKING HERO -->
+<section class="booking-hero" aria-labelledby="hero-heading" id="top">
+  <div class="hero-eyebrow" aria-hidden="true">Free Custom Cleaning Quote</div>
+  <h1 class="hero-h1" id="hero-heading" style="max-width:760px;">Tell Us About Your Home.<br>We&#8217;ll Help You Find <em>the Right Cleaning Plan.</em></h1>
+  <p class="hero-sub" style="max-width:620px;">Tell us about your home, schedule, and cleaning priorities. We&#8217;ll review the details, clarify the right scope, and help you understand the next step.</p>
+  <div class="hero-cta-group">
+    <a href="#quote-form" class="btn-primary">Start My Free Quote</a>
+  </div>
+  <div class="hero-trust" aria-hidden="true">Free Quote<span>&middot;</span>Clear Scope<span>&middot;</span>No Pressure<span>&middot;</span>Colorado Front Range</div>
+</section>
+
+<!-- SECTION 3 — MAIN QUOTE FORM -->
+<div class="services-bg" id="quote-form">
+  <section class="section" aria-labelledby="quote-form-heading">
+    <div class="section-eyebrow">Request Your Quote</div>
+    <h2 class="section-title reveal" id="quote-form-heading">Request Your Free<br><em>Cleaning Quote.</em></h2>
+    <p class="section-intro reveal">The more detail you share, the easier it is to understand the right cleaning scope. If you are not sure about something, choose the closest option and we can clarify it during follow-up.</p>
+
+    <!--
+      ============================================================
+      FORM INTEGRATION NOTE FOR DEVELOPER:
+      This is a temporary static form. It is NOT wired to a backend
+      and does NOT send real leads anywhere. On submit, it simply
+      prevents the default action and shows a confirmation message.
+
+      WHEN READY TO GO LIVE WITH HUBSPOT:
+      1. KEEP the outer container below (the element with the
+         classes quote-form-wrap and quote-form-wrap--wide, and the
+         id hubspot-form-target). Do not delete or replace this
+         container — it provides the card background, border,
+         padding, and shadow that match the rest of the site.
+      2. REMOVE only the temporary static form element and its
+         contents (the form starting at the line with the
+         data-cleaning-form attribute, down through its closing
+         tag).
+      3. INSERT the HubSpot embed (the HubSpot forms script plus the
+         form-frame container it generates, configured with your
+         region, form ID, and portal ID) inside that same outer
+         container, in place of the form you removed.
+
+      The heading and intro paragraph above this container can stay
+      or be removed depending on whether the HubSpot form includes
+      its own heading.
+      ============================================================
+    -->
+    <div class="quote-form-wrap quote-form-wrap--wide reveal" id="hubspot-form-target">
+      <h3>Request My Free Cleaning Quote</h3>
+      <p class="form-sub">Free quote. Clear next step. No pressure to move forward.</p>
+      <form data-cleaning-form aria-label="Request your free cleaning quote">
+        <div class="form-grid two-col">
+          <div class="form-field"><label for="name">Name</label><input id="name" type="text" name="name" autocomplete="name" required></div>
+          <div class="form-field"><label for="phone">Phone</label><input id="phone" type="tel" name="phone" autocomplete="tel" required></div>
+          <div class="form-field"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required></div>
+          <div class="form-field"><label for="city">City / Area</label><input id="city" type="text" name="city" autocomplete="address-level2"></div>
+
+          <div class="form-field"><label for="home-type">Home Type</label>
+            <select id="home-type" name="home_type">
+              <option value="" selected disabled>Select an option</option>
+              <option>Single-family home</option>
+              <option>Townhome</option>
+              <option>Apartment</option>
+              <option>Condo</option>
+              <option>Rental property</option>
+              <option>Short-term rental / Airbnb</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-field"><label for="bedrooms">Bedrooms</label>
+            <select id="bedrooms" name="bedrooms">
+              <option value="" selected disabled>Select an option</option>
+              <option>Studio</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </div>
+
+          <div class="form-field"><label for="bathrooms">Bathrooms</label>
+            <select id="bathrooms" name="bathrooms">
+              <option value="" selected disabled>Select an option</option>
+              <option>1</option>
+              <option>1.5</option>
+              <option>2</option>
+              <option>2.5</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+          </div>
+
+          <div class="form-field"><label for="cleaning-type">Cleaning Type</label>
+            <select id="cleaning-type" name="cleaning_type">
+              <option value="" selected disabled>Select an option</option>
+              <option>Recurring Cleaning</option>
+              <option>Deep Cleaning</option>
+              <option>Move-In Cleaning</option>
+              <option>Move-Out Cleaning</option>
+              <option>Rental / Airbnb Turnover</option>
+              <option>Kitchen &amp; Bathroom Cleaning</option>
+              <option>Apartment / Condo Cleaning</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+
+          <div class="form-field"><label for="frequency">Desired Frequency</label>
+            <select id="frequency" name="frequency">
+              <option value="" selected disabled>Select an option</option>
+              <option>One-Time</option>
+              <option>Weekly</option>
+              <option>Biweekly</option>
+              <option>Monthly</option>
+              <option>Custom</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field" style="margin-top:12px;">
+          <label id="pets-label">Pets?</label>
+          <div class="form-radio-group" role="group" aria-labelledby="pets-label">
+            <label><input type="radio" name="pets" value="no-pets">No Pets</label>
+            <label><input type="radio" name="pets" value="dog">Dog</label>
+            <label><input type="radio" name="pets" value="cat">Cat</label>
+            <label><input type="radio" name="pets" value="multiple">Multiple Pets</label>
+            <label><input type="radio" name="pets" value="other">Other</label>
+          </div>
+        </div>
+
+        <div class="form-field" style="margin-top:16px;">
+          <label for="timeline">Preferred Start Timeline</label>
+          <select id="timeline" name="timeline">
+            <option value="" selected disabled>Select an option</option>
+            <option>As Soon As Possible</option>
+            <option>This Week</option>
+            <option>Within 2 Weeks</option>
+            <option>This Month</option>
+            <option>1&#8211;3 Months</option>
+            <option>Just Gathering Information</option>
+          </select>
+        </div>
+
+        <div class="form-field" style="margin-top:16px;">
+          <label for="message">Message / Notes</label>
+          <textarea id="message" name="message" placeholder="Tell us anything else that would help us understand the home or cleaning priorities."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary form-submit" style="margin-top:18px;">Request My Free Cleaning Quote</button>
+        <p class="form-microcopy">Free quote. Clear next step. No pressure to move forward.</p>
+      </form>
+    </div>
+    <!-- END FORM INTEGRATION AREA — see developer note above: keep the outer wrapper, swap only the temporary form for the HubSpot embed -->
+  </section>
+</div>
+
+<!-- SECTION 4 — WHAT HAPPENS NEXT -->
+<div class="process-outer" id="process-next">
+  <div class="section-eyebrow">What Happens Next</div>
+  <h2 class="section-title reveal">A Clear Next Step After<br><em>You Request a Quote.</em></h2>
+
+  <div class="process-steps">
+    <div class="process-step"><div class="process-num">1</div><div><h3>We review the details</h3><p>We look at the home type, cleaning type, schedule, pets, bedrooms, bathrooms, and any notes you shared.</p></div></div>
+    <div class="process-step"><div class="process-num">2</div><div><h3>We clarify the scope</h3><p>If anything is unclear, we follow up before recommending the right next step.</p></div></div>
+    <div class="process-step"><div class="process-num">3</div><div><h3>You get a cleaning quote</h3><p>You receive a clear quote or recommendation based on what the space actually needs.</p></div></div>
+    <div class="process-step"><div class="process-num">4</div><div><h3>You schedule the cleaning</h3><p>Once the scope makes sense, we help set the visit or recurring cleaning schedule.</p></div></div>
+  </div>
+</div>
+
+<!-- SECTION 5 — WHAT AFFECTS THE QUOTE -->
+<div class="services-bg" id="quote-factors">
+  <section class="section" aria-labelledby="factors-heading">
+    <div class="section-eyebrow">Quote Factors</div>
+    <h2 class="section-title reveal" id="factors-heading">What Can Affect<br><em>a Cleaning Quote?</em></h2>
+    <p class="section-intro reveal">The goal is not to make the quote complicated. These details simply help us understand the amount of work and the right cleaning scope.</p>
+
+    <div class="factor-grid">
+      <div class="factor-card"><h3>Home size</h3><p>Bedrooms, bathrooms, total square footage, and layout can affect the time needed.</p></div>
+      <div class="factor-card"><h3>Cleaning type</h3><p>Recurring maintenance, deep cleaning, move-out cleaning, and turnover cleaning require different scopes.</p></div>
+      <div class="factor-card"><h3>Bathrooms and kitchens</h3><p>High-use areas often need more detailed attention than lightly used rooms.</p></div>
+      <div class="factor-card"><h3>Pets and pet hair</h3><p>Pet hair, shedding, and access instructions can affect cleaning time and priorities.</p></div>
+      <div class="factor-card"><h3>Frequency</h3><p>Weekly, biweekly, monthly, and one-time cleaning all have different starting points.</p></div>
+      <div class="factor-card"><h3>Priority areas</h3><p>Some homes need more attention in kitchens, bathrooms, floors, dusting, or specific rooms.</p></div>
+      <div class="factor-card"><h3>Current condition</h3><p>A home that has not been professionally cleaned recently may need a deeper first visit.</p></div>
+      <div class="factor-card"><h3>Add-on tasks</h3><p>Inside appliances, baseboards, interior windows, and other detail work may change the scope.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- SECTION 6 — REASSURANCE / TRUST -->
+<section class="section" aria-labelledby="trust-heading">
+  <div class="proof-split">
+    <div>
+      <div class="section-eyebrow">Clear Scope. Cleaner Process.</div>
+      <h2 class="section-title reveal" id="trust-heading">A Cleaning Quote Should Feel<br><em>Simple, Not Confusing.</em></h2>
+      <p class="section-intro reveal">We believe a cleaning quote should make the next step easier, not more confusing. Our process is built around understanding what matters, explaining the scope, and helping you choose the cleaning plan that fits the home.</p>
+
+      <ul class="proof-list reveal">
+        <li>No pressure to move forward</li>
+        <li>Clear scope before scheduling</li>
+        <li>Recurring and one-time cleaning options</li>
+        <li>Cleaning plans based on the actual home and priorities</li>
+        <li>Built for homeowners, families, property owners, and professionals</li>
+      </ul>
+    </div>
+    <div class="proof-visual">
+      <div class="proof-stage">
+        <img src="apexridge-cleaning-quote-coordinator-answering-phone.webp"
+          alt="Apexridge Cleaning quote coordinator answering a customer call"
+          width="1122" height="1402" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7 — FAQ -->
+<div class="services-bg">
+  <section class="section" id="faq" aria-labelledby="faq-heading">
+    <div class="section-eyebrow">Questions</div>
+    <h2 class="section-title reveal" id="faq-heading">Questions About Requesting<br><em>a Cleaning Quote.</em></h2>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary>Do I have to know exactly what kind of cleaning I need?</summary>
+        <p>No. Choose the closest option and share a short note. We can help clarify the right service and next step.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I request recurring cleaning?</summary>
+        <p>Yes. You can request weekly, biweekly, monthly, or custom recurring cleaning depending on your home and schedule.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I request move-in or move-out cleaning?</summary>
+        <p>Yes. We can help with move-in, move-out, and rental turnover cleaning.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you clean homes with pets?</summary>
+        <p>Yes. Include pet information in the quote request so we can account for pet hair, access, and any special instructions.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens after I submit the form?</summary>
+        <p>We review the details and follow up with the next step. If anything is unclear, we may ask a few questions before preparing the quote or recommendation.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is the quote free?</summary>
+        <p>Yes. Requesting a cleaning quote is free, and there is no pressure to move forward.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What areas do you serve?</summary>
+        <p>We serve Colorado&#8217;s Front Range, including Colorado Springs, Monument, Castle Rock, Parker, Franktown, Highlands Ranch, Littleton, Denver, Golden, Fort Collins, and nearby communities.</p>
+      </details>
+    </div>
+  </section>
+</div>
+
+<!-- SECTION 8 — FINAL CTA -->
+<section class="final-cta" aria-labelledby="final-cta-heading">
+  <div class="section-eyebrow">Free Custom Cleaning Quote</div>
+  <h2 id="final-cta-heading">Ready to Tell Us<br><em>About Your Home?</em></h2>
+  <p>Start with the quote form above. Share the basics, and we&#8217;ll help clarify the right cleaning scope and next step.</p>
+  <div class="cta-group">
+    <a href="#quote-form" class="btn-primary" style="min-width:260px;">Start My Free Quote</a>
+  </div>
+  <p class="cta-microcopy">Free quote. Clear next step. No pressure.</p>
+</section>
+
+</main>
+
+<!-- SECTION 9 — FOOTER -->
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Apexridge Cleaning</div>
+        <p class="footer-tagline">Apexridge Cleaning provides recurring home cleaning, deep cleaning, move-in and move-out cleaning, rental turnover cleaning, and custom cleaning quotes across Colorado&#8217;s Front Range.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <div class="footer-col-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#cleaning-plan">Cleaning Plan</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="what-to-expect.html">What to Expect</a></li>
+            <li><a href="index.html#process">Process</a></li>
+            <li><a href="service-area.html">Service Area</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Get Started</div>
+          <ul class="footer-links">
+            <li><a href="#quote-form">Request Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <!-- TODO: Replace with final business contact information -->
+          <ul class="footer-links">
+            <li><a href="tel:+17195550100">(719) 555-0100</a></li>
+            <li><a href="mailto:hello@apexridgecleaning.com">hello@apexridgecleaning.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-area">Apexridge Cleaning provides recurring home cleaning, deep cleaning, move-in and move-out cleaning, rental turnover cleaning, and custom cleaning quotes across Colorado&#8217;s Front Range, including Colorado Springs, Monument, Castle Rock, Parker, Highlands Ranch, Littleton, Denver, Golden, Fort Collins, and nearby communities.</p>
+      <p>&copy; 2026 Apexridge Cleaning</p>
+    </div>
+  </div>
+</footer>
+
+<!-- SECTION 10 — STICKY MOBILE CTA -->
+<div class="sticky-cta" id="sticky-cta" role="complementary" aria-label="Quick quote access">
+  <p><strong>Free Cleaning Quote</strong>Tell us about your space.</p>
+  <a href="#quote-form" aria-label="Start your free cleaning quote">Start Quote</a>
+</div>
+
+
+<script>
+// ── SCROLL REVEAL ──
+var revealObs = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+document.querySelectorAll('.reveal').forEach(function (el) { revealObs.observe(el); });
+
+document.querySelectorAll('.service-card, .plan-card, .problem-card, .process-step, .scenario-card, .factor-card').forEach(function (card, i) {
+  card.style.transitionDelay = ((i % 3) * 0.06) + 's';
+  revealObs.observe(card);
+});
+
+// ── STICKY CTA: hide when hero CTAs are in view ──
+var heroCtas = document.querySelector('.hero-cta-group');
+var stickyCta = document.getElementById('sticky-cta');
+if (heroCtas && stickyCta) {
+  var stickyObs = new IntersectionObserver(function (entries) {
+    stickyCta.style.transform = entries[0].isIntersecting ? 'translateY(120%)' : 'translateY(0)';
+  }, { threshold: 0.5 });
+  stickyObs.observe(heroCtas);
+}
+
+// ── MOBILE NAV TOGGLE ──
+(function () {
+  var btn = document.getElementById('mob-toggle');
+  var nav = document.getElementById('mobile-nav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+
+// ── FORM SUBMIT ──
+// TEMPORARY placeholder behavior only. This does NOT send data anywhere.
+// It exists so the static form doesn't reload/navigate on submit.
+// Remove this handler entirely once the HubSpot embed replaces the
+// static form in the #quote-form section.
+document.querySelectorAll('form[data-cleaning-form]').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) {
+      var original = btn.textContent;
+      btn.textContent = 'Thank you — your quote request has been received.';
+      btn.style.pointerEvents = 'none';
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.style.pointerEvents = '';
+        form.reset();
+      }, 5000);
+    }
+  });
+});
+
+</script>
+</body>
+</html>
