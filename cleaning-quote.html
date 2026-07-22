@@ -10,7 +10,12 @@
 <meta property="og:description" content="Tell Apexridge Cleaning about your home, cleaning needs, schedule, pets, and priorities to request a free custom cleaning quote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.apexridgecleaning.com/cleaning-quote.html">
-<meta property="og:image" content="apexridge-cleaning-colorado-service-van-and-cleaner.webp">
+<meta property="og:image" content="apexridge-cleaning-modern-home-with-professional-cleaners-at-work.webp">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F8F7F4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
@@ -163,12 +168,7 @@ nav {
 @media(min-width: 900px) { .hero-visual { margin-top: 0; } }
 @media(max-width: 899px) { .hero-visual { display: none; } }
 .hero-stage { position: relative; width: 100%; max-width: 380px; }
-.hero-stage::after {
-  content: ''; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%);
-  width: 58%; height: 14px; background: radial-gradient(ellipse, rgba(35,35,35,0.08) 0%, transparent 70%);
-  border-radius: 50%; pointer-events: none; z-index: 0;
-}
-.hero-stage img { display: block; width: 100%; height: auto; position: relative; z-index: 1; border-radius: 10px; box-shadow: var(--shadow-md); }
+.hero-stage img { display: block; width: 100%; height: auto; position: relative; z-index: 1; }
 
 /* ── TRUST STRIP ── */
 .trust-strip { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 0 24px; overflow-x: auto; }
@@ -248,13 +248,6 @@ nav {
 .service-card .btn-text { align-self: flex-start; }
 
 /* ── PROOF ── */
-.proof-split { display: block; }
-@media(min-width: 960px) { .proof-split { display: grid; grid-template-columns: 5fr 4fr; gap: 44px; align-items: center; } }
-.proof-visual { margin-top: 40px; display: flex; justify-content: center; }
-@media(min-width: 960px) { .proof-visual { margin-top: 0; } }
-@media(max-width: 959px) { .proof-visual { display: none; } }
-.proof-stage { position: relative; width: 100%; max-width: 300px; }
-.proof-stage img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-md); }
 .proof-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin: 20px 0 24px; }
 .proof-list li { display: flex; gap: 10px; font-size: 0.92rem; color: var(--charcoal-lt); line-height: 1.5; align-items: flex-start; }
 .proof-list li::before {
@@ -262,6 +255,11 @@ nav {
   background: var(--mint); color: var(--mint-dk); font-size: 0.7rem; font-weight: 700;
   display: flex; align-items: center; justify-content: center; margin-top: 2px;
 }
+/* V2: center the entire Clearer Experience composition (image removed) */
+.clearer-experience { text-align: center; }
+.clearer-experience > p.section-intro { margin-left: auto; margin-right: auto; }
+.clearer-experience .proof-list { max-width: 380px; margin-left: auto; margin-right: auto; text-align: left; }
+.clearer-experience .cta-group { justify-content: center; }
 
 /* ── CITY PILLS ── */
 .city-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
@@ -558,7 +556,6 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
     <p class="hero-sub">Share the home, cleaning type, schedule, pets, rooms, and timing. We&#8217;ll review the details and help clarify the right scope and next step.</p>
     <div class="hero-cta-group">
       <a href="#lead-form" class="btn-primary">Request My Free Cleaning Quote</a>
-      <a href="tel:+17195550100" class="btn-secondary">Call (719) 555-0100</a>
     </div>
     <div class="hero-trust" aria-hidden="true">Free Quote<span>&middot;</span>Clear Scope<span>&middot;</span>No Pressure<span>&middot;</span>Colorado Front Range</div>
     <ul class="proof-list" style="margin-top:22px;margin-bottom:0;">
@@ -569,8 +566,8 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
   </div>
   <div class="hero-visual">
     <div class="hero-stage">
-      <img src="apexridge-cleaning-colorado-service-van-and-cleaner.webp"
-        alt="Apexridge Cleaning service van and cleaning professional serving Colorado homeowners"
+      <img src="apexridge-cleaning-modern-home-with-professional-cleaners-at-work.webp"
+        alt="Cutaway view of a Colorado home with the Apexridge Cleaning team cleaning multiple rooms"
         width="1448" height="1086" loading="eager" fetchpriority="high">
     </div>
   </div>
@@ -820,33 +817,22 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
 
 <!-- SECTION 9 — WHY HOMEOWNERS CHOOSE A CLEARER PROCESS -->
 <div class="services-bg">
-  <section class="section" aria-labelledby="clearer-heading">
-    <div class="proof-split">
-      <div>
-        <div class="section-eyebrow">A Clearer Experience</div>
-        <h2 class="section-title reveal" id="clearer-heading">Cleaning Service Should Feel<br><em>Simple Before the First Visit.</em></h2>
-        <p class="section-intro reveal">We review the home, requested service, schedule, pets, rooms, and priorities before clarifying the next step. The goal is a cleaning scope that fits the home&#8212;not forcing every property into the same package.</p>
+  <section class="section clearer-experience" aria-labelledby="clearer-heading">
+    <div class="section-eyebrow">A Clearer Experience</div>
+    <h2 class="section-title reveal" id="clearer-heading">Cleaning Service Should Feel<br><em>Simple Before the First Visit.</em></h2>
+    <p class="section-intro reveal">We review the home, requested service, schedule, pets, rooms, and priorities before clarifying the next step. The goal is a cleaning scope that fits the home&#8212;not forcing every property into the same package.</p>
 
-        <ul class="proof-list reveal">
-          <li>Free custom cleaning quote</li>
-          <li>Clear next step</li>
-          <li>Multiple cleaning options</li>
-          <li>Home-specific scope</li>
-          <li>No-pressure quote process</li>
-          <li>Colorado Front Range service area</li>
-        </ul>
+    <ul class="proof-list reveal">
+      <li>Free custom cleaning quote</li>
+      <li>Clear next step</li>
+      <li>Multiple cleaning options</li>
+      <li>Home-specific scope</li>
+      <li>No-pressure quote process</li>
+      <li>Colorado Front Range service area</li>
+    </ul>
 
-        <div class="cta-group" style="margin-top:16px;">
-          <a href="#lead-form" class="btn-primary">Tell Us About Your Home</a>
-        </div>
-      </div>
-      <div class="proof-visual">
-        <div class="proof-stage">
-          <img src="apexridge-cleaning-woman-wiping-kitchen-counter.webp"
-            alt="Apexridge Cleaning professional carefully cleaning a kitchen counter"
-            width="1122" height="1402" loading="lazy">
-        </div>
-      </div>
+    <div class="cta-group" style="margin-top:16px;">
+      <a href="#lead-form" class="btn-primary">Tell Us About Your Home</a>
     </div>
   </section>
 </div>

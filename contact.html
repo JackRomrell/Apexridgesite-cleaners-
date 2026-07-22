@@ -11,6 +11,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.apexridgecleaning.com/contact.html">
 <meta property="og:image" content="apexridge-cleaning-quote-coordinator-answering-phone.webp">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F8F7F4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
@@ -186,12 +191,7 @@ nav {
 @media(min-width: 900px) { .hero-visual { margin-top: 0; } }
 @media(max-width: 899px) { .hero-visual { display: none; } }
 .hero-stage { position: relative; width: 100%; max-width: 380px; }
-.hero-stage::after {
-  content: ''; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%);
-  width: 58%; height: 14px; background: radial-gradient(ellipse, rgba(35,35,35,0.08) 0%, transparent 70%);
-  border-radius: 50%; pointer-events: none; z-index: 0;
-}
-.hero-stage img { display: block; width: 100%; height: auto; position: relative; z-index: 1; border-radius: 10px; box-shadow: var(--shadow-md); }
+.hero-stage img { display: block; width: 100%; height: auto; position: relative; z-index: 1; }
 
 /* ── FORM ── */
 /* V2: center the General Message intro above the form */
@@ -487,15 +487,12 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
     <span>Cleaning</span>
   </a>
   <ul class="nav-links" role="list">
-    <li><a href="index.html">Home</a></li>
     <li><a href="index.html#cleaning-plan">Cleaning Plan</a></li>
     <li><a href="services.html">Services</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="what-to-expect.html">What to Expect</a></li>
-    <li><a href="index.html#process">Process</a></li>
     <li><a href="service-area.html">Service Area</a></li>
     <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
-    <li><a href="#faq">FAQ</a></li>
   </ul>
   <div class="nav-right">
     <a href="tel:+17195550100" class="nav-phone">(719) 555-0100</a>
@@ -507,15 +504,12 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
 </nav>
 
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
-  <a href="index.html">Home</a>
   <a href="index.html#cleaning-plan">Cleaning Plan</a>
   <a href="services.html">Services</a>
   <a href="about.html">About</a>
   <a href="what-to-expect.html">What to Expect</a>
-  <a href="index.html#process">Process</a>
   <a href="service-area.html">Service Area</a>
   <a href="contact.html">Contact</a>
-  <a href="#faq">FAQ</a>
   <a href="booking.html">Request Quote</a>
 </nav>
 
@@ -534,7 +528,7 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
   </div>
   <div class="hero-visual">
     <div class="hero-stage">
-      <img src="apexridge-cleaning-quote-coordinator-answering-phone.webp"
+      <img src="apexridge-cleaning-minimalist-office-with-woman-at-desk.webp"
         alt="Apexridge Cleaning coordinator answering a customer call"
         width="1122" height="1402" loading="eager" fetchpriority="high">
     </div>
