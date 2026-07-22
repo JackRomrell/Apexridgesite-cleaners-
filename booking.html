@@ -293,13 +293,6 @@ nav {
 .service-card .btn-text { align-self: flex-start; }
 
 /* ── PROOF ── */
-.proof-split { display: block; }
-@media(min-width: 960px) { .proof-split { display: grid; grid-template-columns: 5fr 4fr; gap: 44px; align-items: center; } }
-.proof-visual { margin-top: 40px; display: flex; justify-content: center; }
-@media(min-width: 960px) { .proof-visual { margin-top: 0; } }
-@media(max-width: 959px) { .proof-visual { display: none; } }
-.proof-stage { position: relative; width: 100%; max-width: 300px; }
-.proof-stage img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-md); }
 .proof-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin: 20px 0 24px; }
 .proof-list li { display: flex; gap: 10px; font-size: 0.92rem; color: var(--charcoal-lt); line-height: 1.5; align-items: flex-start; }
 .proof-list li::before {
@@ -307,6 +300,10 @@ nav {
   background: var(--mint); color: var(--mint-dk); font-size: 0.7rem; font-weight: 700;
   display: flex; align-items: center; justify-content: center; margin-top: 2px;
 }
+/* V2: center the entire Clear Scope, Cleaner Process composition (image removed) */
+.trust-reassurance { text-align: center; }
+.trust-reassurance > p.section-intro { margin-left: auto; margin-right: auto; }
+.trust-reassurance .proof-list { max-width: 420px; margin-left: auto; margin-right: auto; text-align: left; }
 .review-quote {
   background: var(--bg-clean); border: 1px solid var(--mint); border-radius: var(--r-sm);
   padding: 22px 24px; font-family: var(--font-display); font-size: 1.02rem; font-style: italic;
@@ -797,29 +794,18 @@ footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 44p
 </div>
 
 <!-- SECTION 6 — REASSURANCE / TRUST -->
-<section class="section" aria-labelledby="trust-heading">
-  <div class="proof-split">
-    <div>
-      <div class="section-eyebrow">Clear Scope. Cleaner Process.</div>
-      <h2 class="section-title reveal" id="trust-heading">A Cleaning Quote Should Feel<br><em>Simple, Not Confusing.</em></h2>
-      <p class="section-intro reveal">We believe a cleaning quote should make the next step easier, not more confusing. Our process is built around understanding what matters, explaining the scope, and helping you choose the cleaning plan that fits the home.</p>
+<section class="section trust-reassurance" aria-labelledby="trust-heading">
+  <div class="section-eyebrow">Clear Scope. Cleaner Process.</div>
+  <h2 class="section-title reveal" id="trust-heading">A Cleaning Quote Should Feel<br><em>Simple, Not Confusing.</em></h2>
+  <p class="section-intro reveal">We believe a cleaning quote should make the next step easier, not more confusing. Our process is built around understanding what matters, explaining the scope, and helping you choose the cleaning plan that fits the home.</p>
 
-      <ul class="proof-list reveal">
-        <li>No pressure to move forward</li>
-        <li>Clear scope before scheduling</li>
-        <li>Recurring and one-time cleaning options</li>
-        <li>Cleaning plans based on the actual home and priorities</li>
-        <li>Built for homeowners, families, property owners, and professionals</li>
-      </ul>
-    </div>
-    <div class="proof-visual">
-      <div class="proof-stage">
-        <img src="apexridge-cleaning-quote-coordinator-answering-phone.webp"
-          alt="Apexridge Cleaning quote coordinator answering a customer call"
-          width="1122" height="1402" loading="lazy">
-      </div>
-    </div>
-  </div>
+  <ul class="proof-list reveal">
+    <li>No pressure to move forward</li>
+    <li>Clear scope before scheduling</li>
+    <li>Recurring and one-time cleaning options</li>
+    <li>Cleaning plans based on the actual home and priorities</li>
+    <li>Built for homeowners, families, property owners, and professionals</li>
+  </ul>
 </section>
 
 <!-- SECTION 7 — FAQ -->
